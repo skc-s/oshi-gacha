@@ -1,7 +1,7 @@
 /* 推しガチャ・天井シミュレーター Service Worker
    画像・音はすべて index.html の中にあるので、HTMLとアイコンをキャッシュすればオフラインで動く。
    index.html を更新したら CACHE のバージョン番号を上げること（古いキャッシュが残るため）。 */
-const CACHE = 'oshi-gacha-v3';
+const CACHE = 'oshi-gacha-v4';
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 
